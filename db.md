@@ -17,6 +17,10 @@
 
 This enhancement demonstrates course outcomes 1, 3 and 4 through relational database design, data integrity, and improved record-keeping decision-making.
 
+## Enhanced Artifact
+
+[Databases Enhancement](InventoryAppHectorAlfaro_Enhancement_3.zip)
+
 ## Enhancement Narrative
 
 ### This artifact is an application for Android mobile platforms designed to track and manage inventory levels. This application was created in 2026 for CS-360: Mobile Architecture and Programming using the Java programming language and Android Studio. Initially, this application allowed users to create accounts, view inventory records, add new items, and adjust item quantities. Previously, I had added role-based permissions and authorization and input validations.
