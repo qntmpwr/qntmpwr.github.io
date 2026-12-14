@@ -19,7 +19,7 @@ This enhancement demonstrates course outcomes 1, 3 and 4 through relational data
 
 ## Enhanced Artifact
 
-[Databases Enhancement](InventoryAppHectorAlfaro_Enhancement_3.zip)
+[Databases Artifact](InventoryAppHectorAlfaro_Enhancement_3.zip)
 
 ## Enhancement Narrative
 
