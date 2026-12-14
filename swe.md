@@ -16,3 +16,5 @@
 ## Course Outcomes
 
 ### This enhancement demonstrates my progress in outcomes 2, 3, and 4.
+
+## Enhancement Narrative
