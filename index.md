@@ -6,3 +6,9 @@
 - [Software Design and Engineering](swe.md)
 - [Data Structures and Algorithms](dsa.md)
 - [Databases](db.md)
+
+## Original Project
+
+# Original Mobile2App developed for CS-360:
+
+[Original Artifact](InventoryAppHectorAlfaro_Original.zip)
