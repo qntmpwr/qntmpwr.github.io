@@ -19,7 +19,7 @@ This enhancement demonstrates Course Outcomes 3 and 4 through algorithm design, 
 
 ## Enhanced Artifact
 
-### [Download the Algorithms and Data Structures Project](InventoryAppHectorAlfaro_Enhancement_3.zip)
+### [Algorithms and Data Structures Project](InventoryAppHectorAlfaro_Enhancement_3.zip)
 
 ## Enhancement Narrative
 
