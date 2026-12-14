@@ -17,6 +17,10 @@
 
 ### This enhancement demonstrates my progress in outcomes 2, 3, and 4.
 
+## Enhanced Artifact
+
+[Software Engineering & Design Artifact](InventoryAppHectorAlfaro_Enhancement_3.zip)
+
 ## Enhancement Narrative
 
 ### This artifact is an application for Android mobile devices designed to track and manage inventory levels. This application was created in 2026 for CS-360: Mobile Architecture and Programming using the Java programming language and Android Studio. Initially, this application allowed users to create accounts, view inventory records, and adjust item quantities. Here I have enhanced this application by improving its architecture, adding role-based permissions, and implementing additional inventory management functions.
